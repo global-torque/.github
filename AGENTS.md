@@ -15,3 +15,19 @@ Before planning, implementation, testing, or review of CI workflow changes, load
 ## Verification
 
 The assigned check role is `devops-check`. No repository package test command is declared. Inspect the affected workflow and use an already-installed YAML or workflow validator when available; do not install tools or infer deployment behavior from workflow syntax.
+
+## Agent responsibilities
+
+Resolve agents and skills by ID through OpenCode discovery. Read references relative to the loaded skill's base directory.
+
+| Step or responsibility | Agent source |
+| --- | --- |
+| Primary-owned steps and decisions | `primary`: [AGENTS.md](./AGENTS.md) |
+| Research report required before complexity assessment | `scout` |
+| Approved review remediation | `fixer` |
+| Specialist review (optional) | `review` |
+| Independent report synthesis | `review-consensus` |
+| Repository verifications | `devops-check` |
+| Execute required checks | `devops-check` |
+| Review-fix verification only | `verify` |
+| Test-value review | `test-value-review` |
